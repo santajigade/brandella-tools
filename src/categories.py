@@ -13,6 +13,7 @@ DV = 'https://brandella.in/tools/developer-tools/'
 EM = 'https://brandella.in/tools/email-marketing-tools/'
 CW = 'https://brandella.in/tools/content-writing-tools/'
 BC = 'https://brandella.in/tools/business-calculators/'
+LS = 'https://brandella.in/tools/local-seo-tools/'
 
 CATEGORIES = [
     dict(slug='seo-tools', short='SEO', name='SEO Tools', pill='SEO',
@@ -253,4 +254,12 @@ CATEGORIES = [
          faqs=[("Are these business calculators free?", "Yes. Every calculator is free, needs no signup, and has no usage limits."),
                ("Are my prices and invoice details uploaded anywhere?", "No. All calculators run entirely in your browser. Amounts, items and rates you enter never leave your device."),
                ("Are the GST rates up to date?", "Yes. The GST calculator uses the rate structure in force since 22 September 2025, with 5% and 18% as the main rates and 40% for sin and luxury goods. Always confirm the rate for your exact HSN or SAC code.")]),
+    dict(slug='local-seo-tools', short='LS', name='Local SEO Tools', pill='Local SEO',
+         card='Free tools to help local businesses get found on Google Maps, collect reviews and rank in near me searches.',
+         hub_title='Free Local SEO Tools: Reviews, Maps and Near Me',
+         hub_desc='Free local SEO tools for shops, clinics and service businesses: get more Google reviews, check your NAP details and rank in near me searches.',
+         hub_lead='Simple tools that help local businesses show up on Google Maps and in near me searches, all in your browser.',
+         faqs=[("Are these local SEO tools free?", "Yes. Every tool is free, needs no signup, and has no usage limits."),
+               ("Do I need to connect my Google Business Profile?", "No. The tools never log in to your profile. You paste or type your details, then copy the result where you need it."),
+               ("Is my business data safe?", "Yes. All tools run entirely in your browser. Names, addresses and phone numbers you enter are never uploaded or stored.")]),
 ]
