@@ -255,16 +255,17 @@ CATEGORIES = [
                ("Are my prices and invoice details uploaded anywhere?", "No. All calculators run entirely in your browser. Amounts, items and rates you enter never leave your device."),
                ("Are the GST rates up to date?", "Yes. The GST calculator uses the rate structure in force since 22 September 2025, with 5% and 18% as the main rates and 40% for sin and luxury goods. Always confirm the rate for your exact HSN or SAC code.")]),
     dict(slug='local-seo-tools', short='LS', name='Local SEO Tools', pill='Local SEO',
-         card='Google review calculator and more free tools to help local businesses win reviews and rank on Google Maps.',
-         hub_title='Free Local SEO Tools: Reviews, Maps and Near Me',
-         hub_desc='Free local SEO tools for shops, clinics and service businesses: plan your Google rating with the review calculator and rank higher on Google Maps.',
+         card='Google review calculator, NAP consistency checker and more free tools to help local businesses win reviews and rank on Google Maps.',
+         hub_title='Free Local SEO Tools: Review Calculator, NAP Checker',
+         hub_desc='Free local SEO tools for shops, clinics and service businesses: plan your Google rating and check your name, address and phone across every listing.',
          hub_lead='Simple tools that help local businesses show up on Google Maps and in near me searches, all in your browser.',
          hub_intro=f'''<h2>Which Local SEO Tool Do You Need?</h2>
     <ul>
       <li><strong>Want a better Google rating?</strong> Use the <a href="{LS}google-review-calculator/">Google Review Calculator</a>. It shows how many 5 star reviews you need to reach 4.5 or any target, and what one bad review costs you.</li>
+      <li><strong>Listed on many sites?</strong> Paste your listings into the <a href="{LS}nap-consistency-checker/">NAP Consistency Checker</a> to find every wrong name, address, phone number or website, with a ready fix list.</li>
       <li><strong>Want Google to read your address, hours and phone correctly?</strong> Use the <a href="{S}local-business-schema-generator/">Local Business Schema Generator</a>.</li>
     </ul>
-    <p>Every tool follows Google's own Business Profile guidance and runs entirely in your browser. More local SEO tools are added regularly.</p>
+    <p>Every tool follows Google's own Business Profile guidelines and runs entirely in your browser. More local SEO tools are added regularly.</p>
     <p>Growing a local business? Read <a href="https://brandella.in/how-to-rank-higher-on-google-maps-2026/">how to rank higher on Google Maps</a> and <a href="https://brandella.in/how-to-get-more-google-reviews/">how to get more Google reviews</a>.</p>''',
          faqs=[("Are these local SEO tools free?", "Yes. Every tool is free, needs no signup, and has no usage limits."),
                ("Do I need to connect my Google Business Profile?", "No. The tools never log in to your profile. You paste or type your details, then copy the result where you need it."),
