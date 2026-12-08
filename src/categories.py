@@ -255,14 +255,15 @@ CATEGORIES = [
                ("Are my prices and invoice details uploaded anywhere?", "No. All calculators run entirely in your browser. Amounts, items and rates you enter never leave your device."),
                ("Are the GST rates up to date?", "Yes. The GST calculator uses the rate structure in force since 22 September 2025, with 5% and 18% as the main rates and 40% for sin and luxury goods. Always confirm the rate for your exact HSN or SAC code.")]),
     dict(slug='local-seo-tools', short='LS', name='Local SEO Tools', pill='Local SEO',
-         card='Google review calculator, NAP consistency checker and more free tools to help local businesses win reviews and rank on Google Maps.',
-         hub_title='Free Local SEO Tools: Review Calculator, NAP Checker',
-         hub_desc='Free local SEO tools for shops, clinics and service businesses: plan your Google rating and check your name, address and phone across every listing.',
+         card='Google review calculator, NAP consistency checker, Business Profile description checker and more free tools to help local businesses rank on Google Maps.',
+         hub_title='Free Local SEO Tools: Reviews, NAP and Descriptions',
+         hub_desc='Free local SEO tools for shops, clinics and service businesses: plan your Google rating, check your NAP across listings and check your profile description.',
          hub_lead='Simple tools that help local businesses show up on Google Maps and in near me searches, all in your browser.',
          hub_intro=f'''<h2>Which Local SEO Tool Do You Need?</h2>
     <ul>
       <li><strong>Want a better Google rating?</strong> Use the <a href="{LS}google-review-calculator/">Google Review Calculator</a>. It shows how many 5 star reviews you need to reach 4.5 or any target, and what one bad review costs you.</li>
       <li><strong>Listed on many sites?</strong> Paste your listings into the <a href="{LS}nap-consistency-checker/">NAP Consistency Checker</a> to find every wrong name, address, phone number or website, with a ready fix list.</li>
+      <li><strong>Writing your profile description or a post?</strong> Check it with the <a href="{LS}google-business-description-checker/">Google Business Description Checker</a> for the 750 character limit, links, promotions and AI filler before Google rejects it.</li>
       <li><strong>Want Google to read your address, hours and phone correctly?</strong> Use the <a href="{S}local-business-schema-generator/">Local Business Schema Generator</a>.</li>
     </ul>
     <p>Every tool follows Google's own Business Profile guidelines and runs entirely in your browser. More local SEO tools are added regularly.</p>
