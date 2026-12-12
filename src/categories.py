@@ -255,12 +255,13 @@ CATEGORIES = [
                ("Are my prices and invoice details uploaded anywhere?", "No. All calculators run entirely in your browser. Amounts, items and rates you enter never leave your device."),
                ("Are the GST rates up to date?", "Yes. The GST calculator uses the rate structure in force since 22 September 2025, with 5% and 18% as the main rates and 40% for sin and luxury goods. Always confirm the rate for your exact HSN or SAC code.")]),
     dict(slug='local-seo-tools', short='LS', name='Local SEO Tools', pill='Local SEO',
-         card='Google review calculator, review request and response generators, NAP consistency checker, Business Profile description checker and lat long converter for ranking on Google Maps.',
-         hub_title='Free Local SEO Tools: Reviews, Requests, NAP and Coordinates',
-         hub_desc='Free local SEO tools for shops and clinics: plan your rating, ask for and reply to reviews, check NAP and your profile description, and convert coordinates.',
+         card='Local keyword generator, Google review calculator, review request and response generators, NAP checker, profile description checker and lat long converter.',
+         hub_title='Free Local SEO Tools: Keywords, Reviews, NAP and Coordinates',
+         hub_desc='Free local SEO tools for shops and clinics: find local keywords, plan your rating, ask for and reply to reviews, check NAP and convert coordinates.',
          hub_lead='Simple tools that help local businesses show up on Google Maps and in near me searches, all in your browser.',
          hub_intro=f'''<h2>Which Local SEO Tool Do You Need?</h2>
     <ul>
+      <li><strong>Planning pages for your city and areas?</strong> Use the <a href="{LS}local-keyword-generator/">Local Keyword Generator</a> to get every near me, best, price and urgent keyword for your services, a page plan and the questions locals ask AI assistants.</li>
       <li><strong>Want a better Google rating?</strong> Use the <a href="{LS}google-review-calculator/">Google Review Calculator</a>. It shows how many 5 star reviews you need to reach 4.5 or any target, and what one bad review costs you.</li>
       <li><strong>Need more reviews?</strong> Paste your Google review link and today's customers into the <a href="{LS}review-request-generator/">Review Request Generator</a> for personal SMS, WhatsApp and email asks with one tap send links, checked for incentives and review gating.</li>
       <li><strong>Got a new review to answer?</strong> Paste it into the <a href="{LS}review-response-generator/">Review Response Generator</a> for three personal replies that follow Google's reply tips and never offer anything in return for a review.</li>

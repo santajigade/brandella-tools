@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://brandella.in/tools/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://brandella.in/tools/seo-tools/</loc>
@@ -398,7 +398,7 @@
   </url>
   <url>
     <loc>https://brandella.in/tools/local-seo-tools/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://brandella.in/tools/local-seo-tools/google-review-calculator/</loc>
@@ -423,5 +423,9 @@
   <url>
     <loc>https://brandella.in/tools/local-seo-tools/review-request-generator/</loc>
     <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://brandella.in/tools/local-seo-tools/local-keyword-generator/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
